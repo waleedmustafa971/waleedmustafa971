@@ -1,4 +1,6 @@
 ## Hi, I'm Waleed
+Waleed Mustafa | وليد مصطفى
+
 Software engineer in Dubai. Mostly AI agents, web and mobile apps.
 
 **Testing shows the presence, not the absence of bugs. (Edsger W. Dijkstra)**
@@ -7,39 +9,40 @@ Software engineer in Dubai. Mostly AI agents, web and mobile apps.
 
 **Make it work, make it right, make it fast. (Kent Beck)**
 
-<a href="https://github.com/waleedmustafa971">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=waleedmustafa971&show_icons=true&count_private=true&theme=transparent&hide_border=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=waleedmustafa971&layout=compact&langs_count=8&theme=transparent&hide_border=true" />
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="generated/overview-dark.svg">
+  <img src="generated/overview-light.svg" alt="GitHub stats">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="generated/languages-dark.svg">
+  <img src="generated/languages-light.svg" alt="Most used languages">
+</picture>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=waleedmustafa971)
 
 ## Recent Projects
 | Project         |                                               |
 | :-------------------------: | :------------------------------: |
-| **[FORGE-0](https://github.com/waleedmustafa971/forge-0-hackathon)**<br><sub>AI debugger, Meta AI Hackathon</sub><br>Click for demo -> | <a href="https://youtu.be/xHabGt0sN4g" title="FORGE-0 demo"><img src="https://img.youtube.com/vi/xHabGt0sN4g/hqdefault.jpg" alt="FORGE-0 demo" width="450"></a> |
-| **NexusOps**<br><sub>Operations platform with agents</sub> | <img src="https://raw.githubusercontent.com/waleedmustafa971/waleedmustafa971.github.io/main/images/nexusops.webp" width="450"> |
-| **[QuietQuorum](https://quietquorum-358a5.web.app/)**<br><sub>Interview notes analysis,<br>Google #BuildHybridAI</sub> | <img src="https://raw.githubusercontent.com/waleedmustafa971/waleedmustafa971.github.io/main/images/quietquorum.webp" width="450"> |
-| **[THARA](https://github.com/waleedmustafa971/THARA)**<br><sub>Food security data for Sudan</sub> | <img src="https://raw.githubusercontent.com/waleedmustafa971/waleedmustafa971.github.io/main/images/thara.webp" width="450"> |
-| **[Sudan DevKit](https://sudan-devkit.vercel.app)**<br><sub>Install npm/Composer packages offline</sub> | <img src="https://raw.githubusercontent.com/waleedmustafa971/waleedmustafa971.github.io/main/images/devkit.webp" width="450"> |
-| **[React Surgeon](https://github.com/waleedmustafa971/React-surgeon)**<br><sub>Fix React bugs with a local model</sub> | <img src="https://raw.githubusercontent.com/waleedmustafa971/React-surgeon/main/assets/branding/react-surgeon-logo-v1.png" width="300"> |
-| **[Please Remain Offline](https://chrollo249.itch.io/please-remain-offline)**<br><sub>Horror game made in Godot</sub> | <img src="https://raw.githubusercontent.com/waleedmustafa971/waleedmustafa971.github.io/main/images/remain-offline.webp" width="450"> |
-| **[PhoneSentry](https://phonesentry.vercel.app)**<br><sub>Spyware scanner for Android and iPhone</sub> | <img src="https://raw.githubusercontent.com/waleedmustafa971/PhoneSentry/main/website/images/logo.png" width="80"> |
-| **[YAQIZ](https://yaqiz-iota.vercel.app)**<br><sub>Invoice fraud checks for UAE companies,<br>Dubai Chamber AI Agents Championship</sub> | <img src="https://skillicons.dev/icons?i=nextjs,ts" height="40"> |
-| **[Max](https://maxsocialapp.com)**<br><sub>Social, food delivery and classifieds app<br>(FocalSoft)</sub> | <img src="https://skillicons.dev/icons?i=react,nodejs,mongodb,aws" height="40"> |
+| **[FORGE-0](https://github.com/waleedmustafa971/forge-0-hackathon)**<br><sub>AI debugger, Meta AI Hackathon.<br>0 false fixes in 117 benchmark runs</sub><br>Click for demo -> | <a href="https://youtu.be/xHabGt0sN4g" title="FORGE-0 demo"><img src="https://img.youtube.com/vi/xHabGt0sN4g/hqdefault.jpg" alt="FORGE-0 demo" width="450"></a> |
+| **NexusOps**<br><sub>Operations platform with agents.<br>37 regression tests, 8 user roles</sub> | <img src="https://raw.githubusercontent.com/waleedmustafa971/waleedmustafa971.github.io/main/images/nexusops.webp" width="450"> |
+| **[QuietQuorum](https://quietquorum-358a5.web.app/)**<br><sub>Interview notes analysis,<br>Google #BuildHybridAI.<br>Raw notes never leave the device</sub> | <img src="https://raw.githubusercontent.com/waleedmustafa971/waleedmustafa971.github.io/main/images/quietquorum.webp" width="450"> |
+| **[THARA](https://github.com/waleedmustafa971/THARA)**<br><sub>Food security data for Sudan.<br>8 models, English and Arabic</sub> | <img src="https://raw.githubusercontent.com/waleedmustafa971/waleedmustafa971.github.io/main/images/thara.webp" width="450"> |
+| **[Sudan DevKit](https://sudan-devkit.vercel.app)**<br><sub>Install npm/Composer packages offline.<br>No runtime dependencies</sub> | <img src="https://raw.githubusercontent.com/waleedmustafa971/waleedmustafa971.github.io/main/images/devkit.webp" width="450"> |
+| **[React Surgeon](https://github.com/waleedmustafa971/React-surgeon)**<br><sub>Fix React bugs with a local model.<br>5.8K downloads</sub> | <img src="https://raw.githubusercontent.com/waleedmustafa971/React-surgeon/main/assets/media/select-element.gif" width="450"> |
+| **[Tessiv](https://tessiv.vercel.app/)**<br><sub>Android security app,<br>Gemma runs on the phone</sub> | <img src="assets/tessiv.gif" width="450"> |
+| **[Please Remain Offline](https://chrollo249.itch.io/please-remain-offline)**<br><sub>Horror game made in Godot.<br>5 shifts, 4 endings</sub> | <img src="https://raw.githubusercontent.com/waleedmustafa971/waleedmustafa971.github.io/main/images/remain-offline.webp" width="450"> |
+| **[PhoneSentry](https://phonesentry.vercel.app)**<br><sub>Spyware scanner for Android and iPhone</sub> | <img src="https://raw.githubusercontent.com/waleedmustafa971/PhoneSentry/main/website/images/app-scan.png" width="450"> |
+| **[YAQIZ](https://yaqiz-iota.vercel.app)**<br><sub>Invoice fraud checks for UAE companies,<br>Dubai Chamber AI Agents Championship.<br>16/16 test invoices correct</sub> | <img src="https://skillicons.dev/icons?i=nextjs,ts" height="40"> |
+| **[Max](https://maxsocialapp.com)**<br><sub>Social, food delivery and classifieds app<br>(FocalSoft). 248 commits</sub> | <img src="https://skillicons.dev/icons?i=react,nodejs,mongodb,aws" height="40"> |
 
 ## Side Projects
 <table style="width: 100%;">
   <tr>
-    <td>Visual Agent<br>(control the desktop with hand gestures)</td>
+    <td><a href="https://github.com/waleedmustafa971/visual-agent">Visual Agent</a><br>(control the desktop with hand gestures)</td>
     <td><img src="https://skillicons.dev/icons?i=py" width="50" height="50"></td>
   </tr>
   <tr>
-    <td>Tessiv<br>(Android security app, runs Gemma locally)</td>
-    <td><img src="https://skillicons.dev/icons?i=kotlin" width="50" height="50"></td>
-  </tr>
-  <tr>
-    <td>DrawDay<br>(pay applications for subcontractors)</td>
+    <td><a href="https://drawday-nine.vercel.app/">DrawDay</a><br>(pay applications for subcontractors)</td>
     <td><img src="https://skillicons.dev/icons?i=spring" width="50" height="50"></td>
   </tr>
   <tr>
@@ -51,7 +54,7 @@ Software engineer in Dubai. Mostly AI agents, web and mobile apps.
     <td><img src="https://skillicons.dev/icons?i=unreal" width="50" height="50"></td>
   </tr>
   <tr>
-    <td>License plate recognition<br>(YOLO + EasyOCR, Arabic and English)</td>
+    <td>License plate recognition<br>(YOLO + EasyOCR, Arabic and English.<br>11s down to 3-4s per car)</td>
     <td><img src="https://skillicons.dev/icons?i=pytorch" width="50" height="50"></td>
   </tr>
   <tr>

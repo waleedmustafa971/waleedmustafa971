@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="208" viewBox="0 0 360 208" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">
+<rect x="0.5" y="0.5" width="359" height="207" rx="6" fill="none" stroke="#30363d"/>
+<text x="20" y="32" font-size="16" font-weight="600" fill="#e6edf3">Most used languages</text>
+<clipPath id="bar"><rect x="20" y="48" width="320" height="8" rx="4"/></clipPath><g clip-path="url(#bar)"><rect x="20.00" y="48" width="86.18" height="8" fill="#e34c26"/><rect x="106.18" y="48" width="52.51" height="8" fill="#3572A5"/><rect x="158.69" y="48" width="44.92" height="8" fill="#3178c6"/><rect x="203.61" y="48" width="39.29" height="8" fill="#f1e05a"/><rect x="242.89" y="48" width="28.24" height="8" fill="#7355dd"/><rect x="271.13" y="48" width="27.87" height="8" fill="#663399"/><rect x="299.00" y="48" width="23.81" height="8" fill="#555555"/><rect x="322.82" y="48" width="17.18" height="8" fill="#4F5D95"/></g>
+<circle cx="25" cy="78" r="5" fill="#e34c26"/><text x="36" y="82" font-size="13" fill="#c9d1d9">HTML <tspan fill="#8b949e">23.8%</tspan></text>
+<circle cx="195" cy="78" r="5" fill="#3572A5"/><text x="206" y="82" font-size="13" fill="#c9d1d9">Python <tspan fill="#8b949e">14.5%</tspan></text>
+<circle cx="25" cy="102" r="5" fill="#3178c6"/><text x="36" y="106" font-size="13" fill="#c9d1d9">TypeScript <tspan fill="#8b949e">12.4%</tspan></text>
+<circle cx="195" cy="102" r="5" fill="#f1e05a"/><text x="206" y="106" font-size="13" fill="#c9d1d9">JavaScript <tspan fill="#8b949e">10.8%</tspan></text>
+<circle cx="25" cy="126" r="5" fill="#7355dd"/><text x="36" y="130" font-size="13" fill="#c9d1d9">C# <tspan fill="#8b949e">7.8%</tspan></text>
+<circle cx="195" cy="126" r="5" fill="#663399"/><text x="206" y="130" font-size="13" fill="#c9d1d9">CSS <tspan fill="#8b949e">7.7%</tspan></text>
+<circle cx="25" cy="150" r="5" fill="#555555"/><text x="36" y="154" font-size="13" fill="#c9d1d9">C <tspan fill="#8b949e">6.6%</tspan></text>
+<circle cx="195" cy="150" r="5" fill="#4F5D95"/><text x="206" y="154" font-size="13" fill="#c9d1d9">PHP <tspan fill="#8b949e">4.7%</tspan></text>
+</svg>
