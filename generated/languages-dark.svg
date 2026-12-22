@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="208" viewBox="0 0 360 208" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">
 <rect x="0.5" y="0.5" width="359" height="207" rx="6" fill="none" stroke="#30363d"/>
 <text x="20" y="32" font-size="16" font-weight="600" fill="#e6edf3">Most used languages</text>
-<clipPath id="bar"><rect x="20" y="48" width="320" height="8" rx="4"/></clipPath><g clip-path="url(#bar)"><rect x="20.00" y="48" width="114.88" height="8" fill="#3572A5"/><rect x="134.88" y="48" width="90.88" height="8" fill="#3178c6"/><rect x="225.77" y="48" width="48.73" height="8" fill="#f1e05a"/><rect x="274.50" y="48" width="32.18" height="8" fill="#A97BFF"/><rect x="306.67" y="48" width="21.60" height="8" fill="#e34c26"/><rect x="328.28" y="48" width="6.64" height="8" fill="#663399"/><rect x="334.92" y="48" width="2.98" height="8" fill="#012456"/><rect x="337.90" y="48" width="2.10" height="8" fill="#fcb32c"/></g>
-<circle cx="25" cy="78" r="5" fill="#3572A5"/><text x="36" y="82" font-size="13" fill="#c9d1d9">Python <tspan fill="#8b949e">35.7%</tspan></text>
-<circle cx="195" cy="78" r="5" fill="#3178c6"/><text x="206" y="82" font-size="13" fill="#c9d1d9">TypeScript <tspan fill="#8b949e">28.2%</tspan></text>
-<circle cx="25" cy="102" r="5" fill="#f1e05a"/><text x="36" y="106" font-size="13" fill="#c9d1d9">JavaScript <tspan fill="#8b949e">15.1%</tspan></text>
-<circle cx="195" cy="102" r="5" fill="#A97BFF"/><text x="206" y="106" font-size="13" fill="#c9d1d9">Kotlin <tspan fill="#8b949e">10.0%</tspan></text>
-<circle cx="25" cy="126" r="5" fill="#e34c26"/><text x="36" y="130" font-size="13" fill="#c9d1d9">HTML <tspan fill="#8b949e">6.7%</tspan></text>
-<circle cx="195" cy="126" r="5" fill="#663399"/><text x="206" y="130" font-size="13" fill="#c9d1d9">CSS <tspan fill="#8b949e">2.1%</tspan></text>
-<circle cx="25" cy="150" r="5" fill="#012456"/><text x="36" y="154" font-size="13" fill="#c9d1d9">PowerShell <tspan fill="#8b949e">0.9%</tspan></text>
-<circle cx="195" cy="150" r="5" fill="#fcb32c"/><text x="206" y="154" font-size="13" fill="#c9d1d9">MDX <tspan fill="#8b949e">0.7%</tspan></text>
+<clipPath id="bar"><rect x="20" y="48" width="320" height="8" rx="4"/></clipPath><g clip-path="url(#bar)"><rect x="20.00" y="48" width="112.30" height="8" fill="#3572A5"/><rect x="132.30" y="48" width="106.67" height="8" fill="#3178c6"/><rect x="238.97" y="48" width="43.94" height="8" fill="#f1e05a"/><rect x="282.92" y="48" width="27.96" height="8" fill="#A97BFF"/><rect x="310.88" y="48" width="18.88" height="8" fill="#e34c26"/><rect x="329.76" y="48" width="5.83" height="8" fill="#663399"/><rect x="335.58" y="48" width="2.59" height="8" fill="#012456"/><rect x="338.17" y="48" width="2.00" height="8" fill="#fcb32c"/></g>
+<circle cx="25" cy="78" r="5" fill="#3572A5"/><text x="36" y="82" font-size="13" fill="#c9d1d9">Python <tspan fill="#8b949e">34.7%</tspan></text>
+<circle cx="195" cy="78" r="5" fill="#3178c6"/><text x="206" y="82" font-size="13" fill="#c9d1d9">TypeScript <tspan fill="#8b949e">33.0%</tspan></text>
+<circle cx="25" cy="102" r="5" fill="#f1e05a"/><text x="36" y="106" font-size="13" fill="#c9d1d9">JavaScript <tspan fill="#8b949e">13.6%</tspan></text>
+<circle cx="195" cy="102" r="5" fill="#A97BFF"/><text x="206" y="106" font-size="13" fill="#c9d1d9">Kotlin <tspan fill="#8b949e">8.7%</tspan></text>
+<circle cx="25" cy="126" r="5" fill="#e34c26"/><text x="36" y="130" font-size="13" fill="#c9d1d9">HTML <tspan fill="#8b949e">5.8%</tspan></text>
+<circle cx="195" cy="126" r="5" fill="#663399"/><text x="206" y="130" font-size="13" fill="#c9d1d9">CSS <tspan fill="#8b949e">1.8%</tspan></text>
+<circle cx="25" cy="150" r="5" fill="#012456"/><text x="36" y="154" font-size="13" fill="#c9d1d9">PowerShell <tspan fill="#8b949e">0.8%</tspan></text>
+<circle cx="195" cy="150" r="5" fill="#fcb32c"/><text x="206" y="154" font-size="13" fill="#c9d1d9">MDX <tspan fill="#8b949e">0.6%</tspan></text>
 </svg>
